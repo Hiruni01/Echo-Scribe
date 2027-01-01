@@ -19,3 +19,6 @@ pgvector>=0.2.5
 
 # Audio Transcription
 faster-whisper>=1.0.3
+
+# Embeddings & Vector Search
+sentence-transformers>=2.7.0 
