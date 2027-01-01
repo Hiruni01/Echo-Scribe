@@ -7,6 +7,7 @@ from faster_whisper import WhisperModel
 from sqlalchemy import select
 from app.core.database import AsyncSessionLocal
 from app.models.meeting import MeetingSession, TranscriptChunk
+from app.services.embeddings import generate_embeddings_batch
 
 logger = logging.getLogger(__name__)
 
